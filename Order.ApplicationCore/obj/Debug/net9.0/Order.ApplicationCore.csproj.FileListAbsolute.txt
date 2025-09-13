@@ -1,0 +1,11 @@
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/bin/Debug/net9.0/Order.ApplicationCore.deps.json
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/bin/Debug/net9.0/Order.ApplicationCore.dll
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/bin/Debug/net9.0/Order.ApplicationCore.pdb
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/Order.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/Order.ApplicationCore.AssemblyInfoInputs.cache
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/Order.ApplicationCore.AssemblyInfo.cs
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/Order.ApplicationCore.csproj.CoreCompileInputs.cache
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/Order.ApplicationCore.dll
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/refint/Order.ApplicationCore.dll
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/Order.ApplicationCore.pdb
+/Users/victorruan/RestAPI/RestAPI/Order.ApplicationCore/obj/Debug/net9.0/ref/Order.ApplicationCore.dll

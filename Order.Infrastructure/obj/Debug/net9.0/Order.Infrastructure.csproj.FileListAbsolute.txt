@@ -1,0 +1,17 @@
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/bin/Debug/net9.0/Order.Infrastructure.deps.json
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/bin/Debug/net9.0/Order.Infrastructure.runtimeconfig.json
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/bin/Debug/net9.0/Order.Infrastructure.dll
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/bin/Debug/net9.0/Order.Infrastructure.pdb
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/bin/Debug/net9.0/Order.ApplicationCore.dll
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/bin/Debug/net9.0/Order.ApplicationCore.pdb
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.csproj.AssemblyReference.cache
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.AssemblyInfoInputs.cache
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.AssemblyInfo.cs
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.In.AA82CA84.Up2Date
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.dll
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/refint/Order.Infrastructure.dll
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.pdb
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/Order.Infrastructure.genruntimeconfig.cache
+/Users/victorruan/RestAPI/RestAPI/Order.Infrastructure/obj/Debug/net9.0/ref/Order.Infrastructure.dll
